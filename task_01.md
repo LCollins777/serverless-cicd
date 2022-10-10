@@ -15,7 +15,7 @@ Is there a way you can test that public access to the static website works witho
 
 ### Bonus Task
 
-This time using only the AWS Command Line Interface, which you can download [here](https://aws.amazon.com/cli/), create and configure another bucket to serve your static site. The [API docs](https://docs.aws.amazon.com/cli/latest/reference/s3api/index.html) will help you here :)
+This time using only the AWS Command Line Interface, which you can install like this `brew install awscli`, create and configure another bucket to serve your static site. The [API docs](https://docs.aws.amazon.com/cli/latest/reference/s3api/index.html) will help you here :)
 
 ## Done?
 
